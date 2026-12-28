@@ -2,7 +2,7 @@
 // Die Runs liegen in localStorage und werden hier nie angefasst.
 // Nach jeder Änderung an der App: node version.mjs (setzt VERSION neu).
 // Eine neue Fassung wird im Hintergrund geladen und gilt ab dem nächsten Start.
-const VERSION = "379fd63d2b37";
+const VERSION = "30e4800609fd";
 const PREFIX = "soullink-app-";
 const CACHE = PREFIX + VERSION;
 const FILES = ["./", "index.html", "spiele.js", "entwicklungen.js", "arenaleiter.js", "exo2.woff2",

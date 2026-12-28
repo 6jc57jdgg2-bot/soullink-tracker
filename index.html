@@ -239,6 +239,8 @@ button:disabled { opacity: .5; cursor: default; }
 
 /* Rechtliches am Seitenende */
 #legal { padding-bottom: 40px; color: var(--muted); font-size: 15px; }
+#install { margin-bottom: 8px; color: var(--muted); font-size: 14px; }
+#install p { margin: 0; }
 #offline-ready { margin: 0 0 8px; text-align: center; }
 #legal .with-info { justify-content: center; margin: 0; }
 #legal .info-text { margin: 16px 0 0; }
@@ -272,11 +274,10 @@ button:disabled { opacity: .5; cursor: default; }
 </header>
 
 <main class="wrap">
-  <section id="install" class="box" hidden>
-    <h2>Als App einrichten</h2>
-    <p>Tippe in Safari auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Öffne die App danach einmal mit Internet über das neue Symbol.</p>
-    <p>Lade deine Runs erst dort. Die App auf dem Home-Bildschirm speichert getrennt von Safari.</p>
-  </section>
+  <div id="install" hidden>
+    <p class="with-info">Offline: „Teilen“, „Zum Home-Bildschirm“<button type="button" class="info" aria-expanded="false" aria-controls="install-info" aria-label="Info: Als App einrichten">i</button></p>
+    <p class="info-text" id="install-info" hidden>Öffne die App danach einmal mit Internet über das neue Symbol. Lade deine Runs erst dort, denn sie speichert getrennt von Safari.</p>
+  </div>
   <p id="notice" role="status" hidden></p>
   <p id="quick-status" role="status" hidden></p>
 
